@@ -1,0 +1,6 @@
+﻿  leet_1768.cpp
+C:\Users\guilh\source\repos\leet_1768\leet_1768\leet_1768.cpp(10,15): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\guilh\source\repos\leet_1768\leet_1768\leet_1768.cpp(11,15): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\guilh\source\repos\leet_1768\leet_1768\leet_1768.cpp(33,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\guilh\source\repos\leet_1768\leet_1768\leet_1768.cpp(34,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  leet_1768.vcxproj -> C:\Users\guilh\source\repos\leet_1768\x64\Debug\leet_1768.exe
