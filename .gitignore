@@ -1,0 +1,13 @@
+# 1. Exceção: Garante que o arquivo .gitignore seja rastreado
+!.gitignore
+
+# 2. Ignorar TUDO o que está na pasta atual e subpastas.
+*
+
+# 3. Exceção para Diretórios: Re-incluir todas as pastas
+# Necessário para que o Git possa "entrar" nelas.
+!*/
+
+# 4. Exceção para os arquivos que você realmente quer:
+# Re-incluir todos os arquivos .cpp em qualquer subdiretório
+!**/*.cpp
